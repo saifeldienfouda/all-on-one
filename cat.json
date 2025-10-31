@@ -1,0 +1,84 @@
+{
+  "home appliances": [
+    {
+      "name": "sofa",
+      "price": 10000,
+      "brand": "modern",
+      "model_year": "2025"
+    },
+    {
+      "name": "bed",
+      "price": 20000,
+      "brand": "modern",
+      "model_year": "2024"
+    }
+  ],
+  "electronics": [
+    {
+      "name": "microwave",
+      "price": 10000,
+      "brand": "tornado",
+      "model_year": "2025"
+    },
+    {
+      "name": "fridge",
+      "price": 80000,
+      "brand": "beko",
+      "model_year": "2025"
+    }
+  ],
+  "clothes": [
+    {
+      "name": "T-shirt",
+      "price": 800,
+      "brand": "adidas",
+      "model_year": "2025"
+    },
+    {
+      "name": "pants",
+      "price": 900,
+      "brand": "defacto",
+      "model_year": "2025"
+    },
+    {
+      "name": "jacket",
+      "price": 900
+    }
+  ],
+  "books": [
+    {
+      "name": "physics book",
+      "price": 230,
+      "brand": "study",
+      "model_year": "2025"
+    },
+    {
+      "name": "maths book",
+      "price": 340,
+      "brand": "study",
+      "model_year": "2025"
+    },
+    {
+      "name": "programming book",
+      "price": 300
+    },
+    {
+      "name": "barakat book",
+      "price": 360
+    }
+  ],
+  "sports": [
+    {
+      "name": "snorkel",
+      "price": 500,
+      "brand": "Cressi",
+      "model_year": "2025"
+    },
+    {
+      "name": "football",
+      "price": 800,
+      "brand": "adidas",
+      "model_year": "2025"
+    }
+  ]
+}

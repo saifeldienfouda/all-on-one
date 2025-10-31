@@ -1,0 +1,90 @@
+[
+    {
+    "username": "ahmed",
+    "password": 1234,
+    "id": 1,
+    "phoneNumber": 20100121218,
+    "mail": "ahmed@gmail.com",
+    "gender": "male",
+    "age": 18,
+    "city": "cairo",
+    "balance": 401
+    },
+    {
+    "username": "saif",
+    "password": 2252,
+    "id": 2,
+    "phoneNumber": 20101232316,
+    "mail": "seif@gmail.com",
+    "gender": "male",
+    "age": 20,
+    "city": "giza",
+    "balance": 1998
+    },
+    {
+    "username": "malak",
+    "password": 1999,
+    "id": 3,
+    "phoneNumber": 2010123145,
+    "mail": "malak@gmail.com",
+    "gender": "female",
+    "age": 19,
+    "city": "cairo",
+    "balance": 400
+    },
+    {
+    "username": "adel",
+    "password": 2222,
+    "id": 4,
+    "phoneNumber": 2010201021,
+    "mail": "adel@gmail.com",
+    "gender": "male",
+    "age": "21",
+    "city": "cairo",
+    "balance": 400
+    },
+    {
+    "username": "sara",
+    "password": 3333,
+    "id": 5,
+    "phoneNumber": 2013041213,
+    "mail": "sara@gmail.com",
+    "gender": "female",
+    "age": "30",
+    "city": "giza",
+    "balance": 200
+    },
+    {
+    "username": "fatma",
+    "password": 0,
+    "id": 6,
+    "phoneNumber": 20100439578,
+    "mail": "fatma@gmail.com",
+    "gender": "female",
+    "age": 30,
+    "city": "giza",
+    "balance": 16100
+    },
+    {
+    "username": "amr",
+    "password": 7777,
+    "id": 7,
+    "phoneNumber": 201005765776,
+    "mail": "amr@gmail.com",
+    "gender": "male",
+    "age": 20,
+    "city": "red sea",
+    "balance": 0
+    },
+    {
+    "username": "amr",
+    "password": 7777,
+    "id": 8,
+    "phoneNumber": 20100424324,
+    "mail": "amr@gmail.com",
+    "gender": "male",
+    "age": 20,
+    "city": "red sea",
+    "balance": 0
+    }
+]

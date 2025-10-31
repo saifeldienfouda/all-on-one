@@ -1,0 +1,33 @@
+[
+  {
+    "id": 2,
+    "username": "Saif",
+    "password": "admin123",
+    "mail": "admin@gmail.com",
+    "governorate": "Banha",
+    "status": "user",
+    "cart": []
+  },
+  {
+    "id": 3,
+    "username": "Fouda",
+    "password": "1234",
+    "mail": "fouda@gmail.com",
+    "governorate": "Benha",
+    "status": "user",
+    "cart": [
+      {
+        "name": "T-shirt",
+        "price": 800,
+        "brand": "adidas",
+        "model_year": "2025"
+      },
+      {
+        "name": "football",
+        "price": 800,
+        "brand": "adidas",
+        "model_year": "2025"
+      }
+    ]
+  }
+]
